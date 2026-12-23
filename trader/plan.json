@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "AVGO",
+  "side": "buy",
+  "date": "2026-11-12",
+  "setup": "orb",
+  "entry": 368.66,
+  "entry_time": "11:20 AM",
+  "entry_bar": 21,
+  "interval": "5m",
+  "opening_range": {
+    "high": 365.71,
+    "low": 354.72,
+    "minutes": 15
+  },
+  "stop": 360.21,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 377.11,
+  "target_r": 1.0,
+  "target_label": "1R (one times the risk)",
+  "risk_per_share": 8.45,
+  "reward_risk": 1.0,
+  "flat_by": "15:55",
+  "stop_detail": "($365.71 + $354.72) / 2 = $360.215, rounded down",
+  "created_at": "2026-11-12T16:30:32Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}
